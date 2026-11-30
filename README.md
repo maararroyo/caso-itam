@@ -1,5 +1,5 @@
-﻿# Del delito a la carpeta de investigacion: una estimación por alcaldía de la Ciudad de Mexico
-
+﻿# De la denuncia a la carpeta: barrera ciudadana e institucional en la cifra negra de la Ciudad de México
+ 
 ## Pregunta de investigación
 
 ¿Que fracción de los delitos que ocurren en cada alcaldía de la Ciudad de México llega a convertirse en una carpeta de investigación, y por qué varía esa fracción entre alcaldías?
